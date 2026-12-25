@@ -2,6 +2,8 @@
 
 Zephyr RTOS workspace for the STM32F4 Discovery board.
 
+How it is built inside (diagrams, build, start, debug): [ARCHITECTURE.md](ARCHITECTURE.md).
+
 ## Project Structure
 
 All user applications live under `applications/`:
