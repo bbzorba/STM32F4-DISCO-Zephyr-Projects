@@ -1,0 +1,39 @@
+/ {
+	chosen {
+		zephyr,console = &cdc_acm_uart0;
+		zephyr,shell-uart = &cdc_acm_uart0;
+	};
+
+	zephyr,user {
+		/* the same two pins as USART3, for the wire check */
+		gps-rx-gpios = <&gpiod 8 GPIO_ACTIVE_HIGH>; /* PD8 -> GPS RX */
+		gps-tx-gpios = <&gpiod 9 GPIO_ACTIVE_HIGH>; /* PD9 <- GPS TX */
+	};
+};
+
+&zephyr_udc0 {
+	cdc_acm_uart0: cdc_acm_uart0 {
+		compatible = "zephyr,cdc-acm-uart";
+	};
+};
+
+/* GPS, same pins as SERIAL2 in the ArduPilot hwdef */
+&usart3 {
+	pinctrl-0 = <&usart3_tx_pd8 &usart3_rx_pd9>;
+	pinctrl-names = "default";
+	current-speed = <9600>;
+	status = "okay";
+};
+
+/* not used here: leave these pins alone */
+&usart1 {
+	status = "disabled";
+};
+
+&usart2 {
+	status = "disabled";
+};
+
+&can2 {
+	status = "disabled";
+};

@@ -1,6 +1,6 @@
 # Architecture
 
-Six small Zephyr RTOS (v3.7.0) applications for the STM32F4 Discovery board (STM32F407). Each app is built alone into one image.
+Seven small Zephyr RTOS (v3.7.0) applications for the STM32F4 Discovery board (STM32F407). Each app is built alone into one image.
 How to set up and use the workspace: [README.md](README.md).
 
 | App (`applications/`) | What it does | Hardware used |
@@ -11,6 +11,7 @@ How to set up and use the workspace: [README.md](README.md).
 | `LIS302_accel_test` | Reads the on-board accelerometer and prints the values | SPI1 |
 | `PX4_Takeoff_and_Land_simple` | Sends a fixed takeoff and land sequence to PX4 (MAVLink v1) | USART3 |
 | `PX4_Takeoff_and_Land` | The same mission as a state machine under a small EDF scheduler | USART3 |
+| `GPS_NEO6M_test` | Checks the wiring of a NEO-6M GPS step by step, report over USB (CN5). Runs behind the ArduPilot bootloader | USART3 (PD8, PD9), USB OTG FS, LEDs |
 
 ## 1. Block diagram
 

@@ -1,0 +1,10 @@
+/* Renode has no USB device for this chip: console on USART2 */
+/ {
+	chosen {
+		zephyr,console = &usart2;
+	};
+};
+
+&usart2 {
+	status = "okay";
+};

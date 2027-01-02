@@ -16,6 +16,7 @@
 #COMPILE_DIR ?= applications/Threaded_Button_LED_Blink
 #COMPILE_DIR ?= applications/LIS302_accel_test
 #COMPILE_DIR ?= applications/PX4_Takeoff_and_Land
+#COMPILE_DIR ?= applications/GPS_NEO6M_test
 COMPILE_DIR ?= applications/PX4_Takeoff_and_Land_simple
 
 BOARD     ?= stm32f4_disco
