@@ -13,6 +13,7 @@ applications/
 ├── Intr_Btn_LED_Blink/
 ├── Intr_Btn_LED_Blink_pressed/
 ├── GPS_NEO6M_test/        (sensor board, see its README)
+├── GPS_NEO6M_chibios/     (the same test on the ChibiOS of ArduPilot, own Makefile)
 ├── LIS302_accel_test/
 ├── sensor_test_common/    (shared code of the sensor board tests, no app)
 └── Threaded_Button_LED_Blink/
